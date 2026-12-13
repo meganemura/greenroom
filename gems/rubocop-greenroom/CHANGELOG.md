@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+- The gem needs Ruby 3.4 or later. Ruby 3.3 is no longer supported.
+
 ## [0.1.0] - 2026-08-22
 
 - Add `Greenroom/ScienceBlockShape`, which requires `use`, `try`, and

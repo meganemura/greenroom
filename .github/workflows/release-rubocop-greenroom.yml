@@ -37,7 +37,7 @@ jobs:
           # Pinned rather than "latest": this job runs the suite as the gate
           # before a push nobody can take back, so a Ruby released this morning
           # must not decide whether a release goes out.
-          ruby-version: '4.0.6'
+          ruby-version: '4.0'
           bundler-cache: true
           working-directory: gems/rubocop-greenroom
       - name: Verify the tag version

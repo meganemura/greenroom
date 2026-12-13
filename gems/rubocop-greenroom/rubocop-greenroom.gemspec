@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.description = "Checks the single-file structure of Greenroom science blocks."
   spec.homepage = "https://github.com/meganemura/greenroom"
   spec.license = "MIT"
-  spec.required_ruby_version = ">= 3.3.0"
+  spec.required_ruby_version = ">= 3.4.0"
   spec.files = Dir["config/**/*.yml", "lib/**/*.rb", "CHANGELOG.md", "LICENSE.txt", "README.md"]
   spec.require_paths = ["lib"]
   spec.metadata["default_lint_roller_plugin"] = "RuboCop::Greenroom::Plugin"
